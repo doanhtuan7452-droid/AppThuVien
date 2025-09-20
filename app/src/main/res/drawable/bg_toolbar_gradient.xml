@@ -1,0 +1,7 @@
+<!-- res/drawable/bg_toolbar_gradient.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:startColor="#0277BD"
+    android:endColor="#0288D1"
+    android:angle="90" />
+</shape>

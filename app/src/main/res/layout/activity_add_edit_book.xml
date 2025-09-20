@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@drawable/bg_card"
+        android:elevation="4dp">
+
+        <EditText
+            android:id="@+id/edtMaSach"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Mã sách"
+            android:background="@drawable/bg_edittext"
+            android:padding="12dp"
+            android:textColor="#000"
+            android:textColorHint="#888" />
+
+        <Spinner
+            android:id="@+id/spinnerTuaSach"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_spinner"
+            android:padding="12dp"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/btnChonTacGia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chọn tác giả"
+            android:textColor="#FFF"
+            android:background="@drawable/bg_button_primary"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:id="@+id/tvTacGiaDuocChon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chưa chọn tác giả"
+            android:textStyle="italic"
+            android:textColor="#444"
+            android:layout_marginTop="8dp" />
+
+        <EditText
+            android:id="@+id/edtViTri"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Vị trí"
+            android:background="@drawable/bg_edittext"
+            android:padding="12dp"
+            android:layout_marginTop="12dp" />
+
+        <EditText
+            android:id="@+id/edtGhiChu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ghi chú"
+            android:background="@drawable/bg_edittext"
+            android:padding="12dp"
+            android:layout_marginTop="12dp" />
+
+        <EditText
+            android:id="@+id/edtDonGia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Đơn giá"
+            android:inputType="numberDecimal"
+            android:background="@drawable/bg_edittext"
+            android:padding="12dp"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/btnLuu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lưu"
+            android:textColor="#FFF"
+            android:background="@drawable/bg_button_success"
+            android:layout_marginTop="16dp" />
+    </LinearLayout>
+</ScrollView>
