@@ -7,7 +7,7 @@ import android.database.sqlite.SQLiteOpenHelper;
 public class LibraryDatabase extends SQLiteOpenHelper {
 
     public static final String DATABASE_NAME = "LibraryDB.db";
-    public static final int DATABASE_VERSION = 10; // Tăng version để onUpgrade được gọi
+    public static final int DATABASE_VERSION = 11; // Tăng version để onUpgrade được gọi
 
     public LibraryDatabase(Context context) {
         super(context, DATABASE_NAME, null, DATABASE_VERSION);
@@ -134,6 +134,10 @@ public class LibraryDatabase extends SQLiteOpenHelper {
                 "HoTen TEXT," +
                 "VaiTro TEXT DEFAULT 'ThuThu'" +
                 ");");
+
+        // Thêm tài khoản admin mặc định
+        db.execSQL("INSERT INTO Admin (TenDangNhap, MatKhau, HoTen, VaiTro) " +
+                "VALUES ('admin', 'admin123', 'Quản trị viên', 'Admin');");
 
         // 13. Session
         db.execSQL("CREATE TABLE Session (" +
