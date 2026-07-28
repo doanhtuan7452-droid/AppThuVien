@@ -1,4 +1,4 @@
-package com.example.thuvien;
+package com.example.thuvien.models;
 
 public class TheThuVien {
     private String maThe, mssv, hoTen, email, soDienThoai, lop, khoa, trangThai;

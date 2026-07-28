@@ -1,4 +1,4 @@
-package com.example.thuvien;
+package com.example.thuvien.models;
 
 public class MuonTraFull {
     public String maPhieu;

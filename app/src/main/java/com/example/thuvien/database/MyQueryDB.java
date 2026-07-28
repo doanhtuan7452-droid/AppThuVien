@@ -1,10 +1,11 @@
-package com.example.thuvien;
+package com.example.thuvien.database;
 
 import android.content.ContentValues;
 import android.content.Context;
 import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
 
+import com.example.thuvien.repository.BaseRepositoryTemplate;
 import com.example.thuvien.interfaces.CatalogRepository;
 import com.example.thuvien.models.ActivityLog;
 import com.example.thuvien.models.Author;

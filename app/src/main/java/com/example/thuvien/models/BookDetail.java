@@ -1,4 +1,4 @@
-package com.example.thuvien;
+package com.example.thuvien.models;
 
 public class BookDetail {
     private String maSach, tieuDe, moTa, ngonNgu, nhaXuatBan, tacGia, hinhAnh, trangThai, viTri;
