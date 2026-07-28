@@ -1,93 +1,128 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.core.widget.NestedScrollView
     xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:padding="16dp"
-    android:background="#FAFAFA"
-    android:fillViewport="true">
+    android:background="@color/library_bg"
+    android:fillViewport="true"
+    android:padding="16dp">
 
     <LinearLayout
-        android:orientation="vertical"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
 
-        <!-- Form nhập mượn trả -->
-        <EditText
-            android:id="@+id/edtMaPhieu"
-            android:hint="Mã phiếu mượn"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content" />
-
-        <EditText
-            android:id="@+id/edtMaThe"
-            android:hint="Mã thẻ thư viện"
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="8dp" />
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="16dp">
 
-        <EditText
-            android:id="@+id/edtHanTra"
-            android:hint="Hạn trả (yyyy-mm-dd)"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp" />
+            <EditText
+                android:id="@+id/edtMaPhieu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_edittext"
+                android:hint="Mã phiếu mượn"
+                android:padding="12dp"
+                android:textColor="@color/library_text_primary"
+                android:textColorHint="@color/library_text_secondary" />
 
-        <EditText
-            android:id="@+id/edtMaSach"
-            android:hint="Mã sách"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp" />
+            <EditText
+                android:id="@+id/edtMaThe"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_edittext"
+                android:hint="Mã thẻ thư viện"
+                android:padding="12dp"
+                android:textColor="@color/library_text_primary"
+                android:textColorHint="@color/library_text_secondary" />
 
-        <EditText
-            android:id="@+id/edtNgayTra"
-            android:hint="Ngày trả (yyyy-mm-dd) hoặc để trống"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp" />
+            <EditText
+                android:id="@+id/edtHanTra"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_edittext"
+                android:hint="Hạn trả (yyyy-mm-dd)"
+                android:padding="12dp"
+                android:textColor="@color/library_text_primary"
+                android:textColorHint="@color/library_text_secondary" />
 
-        <EditText
-            android:id="@+id/edtSoTienCoc"
-            android:hint="Số tiền cọc"
-            android:inputType="numberDecimal"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp" />
+            <EditText
+                android:id="@+id/edtMaSach"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_edittext"
+                android:hint="Mã sách"
+                android:padding="12dp"
+                android:textColor="@color/library_text_primary"
+                android:textColorHint="@color/library_text_secondary" />
 
-        <CheckBox
-            android:id="@+id/checkboxDaHoanTien"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Đã hoàn tiền"
-            android:layout_marginTop="8dp" />
+            <EditText
+                android:id="@+id/edtNgayTra"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_edittext"
+                android:hint="Ngày trả (yyyy-mm-dd) hoặc để trống"
+                android:padding="12dp"
+                android:textColor="@color/library_text_primary"
+                android:textColorHint="@color/library_text_secondary" />
 
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnLuuMuonTra"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:text="Lưu Mượn Trả"
-            android:textColor="#FFFFFF"
-            android:backgroundTint="#2196F3" />
+            <EditText
+                android:id="@+id/edtSoTienCoc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_edittext"
+                android:hint="Số tiền cọc"
+                android:inputType="numberDecimal"
+                android:padding="12dp"
+                android:textColor="@color/library_text_primary"
+                android:textColorHint="@color/library_text_secondary" />
 
-        <!-- Danh sách mượn trả -->
+            <CheckBox
+                android:id="@+id/checkboxDaHoanTien"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Đã hoàn tiền"
+                android:textColor="@color/library_text_primary" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLuuMuonTra"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Lưu Mượn Trả"
+                android:textColor="@color/library_on_primary"
+                app:backgroundTint="@color/library_primary"
+                app:cornerRadius="14dp" />
+        </LinearLayout>
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
             android:text="Danh sách phiếu mượn"
+            android:textColor="@color/library_text_primary"
             android:textSize="16sp"
-            android:textStyle="bold"
-            android:layout_marginTop="24dp"
-            android:textColor="#333333" />
+            android:textStyle="bold" />
 
         <androidx.recyclerview.widget.RecyclerView
             android:id="@+id/recyclerMuonTra"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_card"
+            android:clipToPadding="false"
             android:nestedScrollingEnabled="false"
-            android:layout_marginTop="8dp" />
+            android:padding="8dp" />
 
     </LinearLayout>
 </androidx.core.widget.NestedScrollView>
-

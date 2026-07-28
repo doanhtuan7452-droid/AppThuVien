@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/main"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="@color/library_bg">
 
-    <!-- Nơi hiển thị nội dung -->
     <FrameLayout
         android:id="@+id/nav_host_fragment"
         android:layout_width="match_parent"
@@ -17,5 +17,10 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_alignParentBottom="true"
+        android:background="@color/library_surface"
+        android:elevation="10dp"
+        app:itemIconTint="@color/library_primary"
+        app:itemRippleColor="@color/library_ripple"
+        app:itemTextColor="@color/library_primary"
         app:menu="@menu/menu_bottom_nav" />
 </RelativeLayout>

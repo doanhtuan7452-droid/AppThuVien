@@ -1,25 +1,30 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/library_bg"
     android:orientation="vertical"
-    android:padding="12dp"
-    android:background="#64B5F6">
+    android:padding="16dp">
 
-    <!-- Thanh tìm kiếm -->
     <EditText
         android:id="@+id/edtSearchBook"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Tìm theo mã sách hoặc tác giả"
+        android:background="@drawable/bg_edittext"
         android:drawableStart="@android:drawable/ic_menu_search"
-        android:padding="10dp" />
+        android:drawablePadding="8dp"
+        android:hint="Tìm theo mã sách hoặc tác giả"
+        android:padding="12dp"
+        android:textColor="@color/library_text_primary"
+        android:textColorHint="@color/library_text_secondary" />
 
-    <!-- Danh sách sách -->
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recyclerBookList"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:paddingTop="8dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="12dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_card"
         android:clipToPadding="false"
-        android:scrollbars="vertical"/>
+        android:padding="8dp"
+        android:scrollbars="vertical" />
 </LinearLayout>

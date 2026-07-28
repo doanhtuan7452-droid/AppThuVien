@@ -4,59 +4,65 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_marginBottom="8dp"
-    card_view:cardCornerRadius="12dp"
-    card_view:cardElevation="4dp">
+    card_view:cardBackgroundColor="@color/library_surface"
+    card_view:cardCornerRadius="14dp"
+    card_view:cardElevation="4dp"
+    card_view:cardUseCompatPadding="true">
 
     <LinearLayout
-        android:orientation="vertical"
-        android:padding="12dp"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
 
         <TextView
             android:id="@+id/txtMaThe"
-            android:text="Mã thẻ: "
-            android:textStyle="bold"
-            android:textColor="#333"
             android:layout_width="wrap_content"
-            android:layout_height="wrap_content" />
+            android:layout_height="wrap_content"
+            android:text="Mã thẻ: "
+            android:textColor="@color/library_text_primary"
+            android:textStyle="bold" />
 
         <TextView
             android:id="@+id/txtHoTen"
-            android:text="Họ tên: "
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp" />
+            android:layout_marginTop="4dp"
+            android:text="Họ tên: "
+            android:textColor="@color/library_text_secondary" />
 
         <TextView
             android:id="@+id/txtTrangThai"
-            android:text="Trạng thái: "
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp" />
+            android:layout_marginTop="4dp"
+            android:text="Trạng thái: "
+            android:textColor="@color/library_text_secondary" />
 
         <LinearLayout
-            android:orientation="horizontal"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="8dp">
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
 
             <Button
                 android:id="@+id/btnSua"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="Sửa" />
+                android:background="@drawable/bg_button_primary"
+                android:text="Sửa"
+                android:textColor="@color/library_on_primary" />
 
             <Button
                 android:id="@+id/btnKhoa"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
                 android:layout_weight="1"
+                android:background="@drawable/bg_button_red"
                 android:text="Khóa"
-                android:textColor="#fff"
-                android:backgroundTint="#F44336"
-                android:layout_marginStart="8dp" />
+                android:textColor="@color/library_on_primary" />
         </LinearLayout>
     </LinearLayout>
 </androidx.cardview.widget.CardView>

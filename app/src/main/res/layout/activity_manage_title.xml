@@ -4,7 +4,7 @@
     android:padding="16dp"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F4F4F4">
+    android:background="@color/library_bg">
 
     <LinearLayout
         android:orientation="vertical"
@@ -94,9 +94,9 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="20dp"
-            android:textColor="#FFFFFF"
-            android:backgroundTint="#4CAF50"
-            app:cornerRadius="12dp" />
+            android:textColor="@color/library_on_primary"
+            android:backgroundTint="@color/library_success"
+            app:cornerRadius="14dp" />
 
         <!-- Danh sách tựa sách -->
         <androidx.recyclerview.widget.RecyclerView

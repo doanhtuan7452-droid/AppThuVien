@@ -1,25 +1,26 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:padding="16dp"
-    android:background="#FAFAFA">
+    android:background="@color/library_bg"
+    android:padding="16dp">
 
     <LinearLayout
         android:id="@+id/layoutThongTin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
         android:background="@drawable/bg_card"
         android:orientation="vertical"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:padding="16dp">
 
-        <!-- Nút Đăng xuất (ẩn mặc định) -->
         <Button
             android:id="@+id/btnDangXuat"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Đăng xuất"
-            android:backgroundTint="@android:color/holo_red_dark"
-            android:textColor="@android:color/white"
             android:layout_marginTop="24dp"
+            android:background="@drawable/bg_button_red"
+            android:text="Đăng xuất"
+            android:textColor="@color/library_on_primary"
+            android:textStyle="bold"
             android:visibility="gone" />
     </LinearLayout>
 </ScrollView>

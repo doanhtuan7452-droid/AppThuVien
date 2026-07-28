@@ -2,7 +2,7 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F5F5F5"
+    android:background="@color/library_bg"
     android:padding="16dp">
 
     <LinearLayout
@@ -20,8 +20,8 @@
             android:hint="Mã sách"
             android:background="@drawable/bg_edittext"
             android:padding="12dp"
-            android:textColor="#000"
-            android:textColorHint="#888" />
+            android:textColor="@color/library_text_primary"
+            android:textColorHint="@color/library_text_secondary" />
 
         <Spinner
             android:id="@+id/spinnerTuaSach"
@@ -36,7 +36,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Chọn tác giả"
-            android:textColor="#FFF"
+            android:textColor="@color/library_on_primary"
             android:background="@drawable/bg_button_primary"
             android:layout_marginTop="12dp"/>
 
@@ -46,7 +46,7 @@
             android:layout_height="wrap_content"
             android:text="Chưa chọn tác giả"
             android:textStyle="italic"
-            android:textColor="#444"
+            android:textColor="@color/library_text_secondary"
             android:layout_marginTop="8dp" />
 
         <EditText
@@ -82,7 +82,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Lưu"
-            android:textColor="#FFF"
+            android:textColor="@color/library_on_primary"
             android:background="@drawable/bg_button_success"
             android:layout_marginTop="16dp" />
     </LinearLayout>

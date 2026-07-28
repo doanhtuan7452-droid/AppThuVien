@@ -6,14 +6,16 @@
     android:layout_height="wrap_content"
     android:layout_marginBottom="10dp"
     android:layout_marginTop="4dp"
-    card_view:cardCornerRadius="12dp"
-    card_view:cardElevation="3dp">
+    card_view:cardBackgroundColor="@color/library_surface"
+    card_view:cardCornerRadius="14dp"
+    card_view:cardElevation="4dp"
+    card_view:cardUseCompatPadding="true">
 
     <RelativeLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:padding="12dp"
-        android:background="#FFFFFF">
+        android:background="@color/library_surface">
 
         <!-- Ngày giờ ở góc trên bên phải -->
         <TextView
@@ -22,7 +24,7 @@
             android:layout_height="wrap_content"
             android:text="dd/MM/yyyy HH:mm:ss"
             android:textSize="12sp"
-            android:textColor="#888888"
+            android:textColor="@color/library_text_secondary"
             android:layout_alignParentEnd="true"
             android:layout_alignParentTop="true" />
 
@@ -46,7 +48,7 @@
             android:layout_marginStart="12dp"
             android:text="Thông báo nội dung"
             android:textSize="15sp"
-            android:textColor="#000000"
+            android:textColor="@color/library_text_primary"
             android:textStyle="bold"
             android:maxLines="3"
             android:ellipsize="end" />

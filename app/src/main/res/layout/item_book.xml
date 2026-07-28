@@ -16,7 +16,7 @@
         android:layout_weight="2"
         android:layout_height="wrap_content"
         android:text="Mã sách"
-        android:textColor="#212121"
+        android:textColor="@color/library_text_primary"
         android:textSize="16sp"
         android:textStyle="bold" />
 
@@ -27,7 +27,7 @@
         android:layout_weight="2"
         android:layout_height="wrap_content"
         android:text="Trạng thái"
-        android:textColor="#555555"
+        android:textColor="@color/library_text_secondary"
         android:textSize="14sp"
         android:layout_marginStart="8dp" />
 
@@ -39,7 +39,7 @@
         android:src="@android:drawable/ic_menu_edit"
         android:contentDescription="Sửa"
         android:background="?attr/selectableItemBackgroundBorderless"
-        app:tint="#4CAF50"
+        app:tint="@color/library_success"
         android:layout_marginStart="8dp" />
 
     <!-- Nút Xóa -->
@@ -50,6 +50,6 @@
         android:src="@android:drawable/ic_menu_delete"
         android:contentDescription="Xóa"
         android:background="?attr/selectableItemBackgroundBorderless"
-        app:tint="#F44336"
+        app:tint="@color/library_danger"
         android:layout_marginStart="4dp" />
 </LinearLayout>

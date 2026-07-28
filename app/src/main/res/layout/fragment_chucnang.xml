@@ -4,7 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:padding="16dp"
-    android:background="#64B5F6">
+    android:background="@color/library_bg">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -12,17 +12,25 @@
         android:orientation="vertical"
         android:gravity="center_horizontal">
 
-        <!-- Tiêu đề -->
-        <TextView
-            android:id="@+id/tvChucNangTitle"
-            android:layout_width="wrap_content"
+        <RelativeLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Chức năng"
-            android:textSize="24sp"
-            android:textStyle="bold"
-            android:textColor="#2C3E50"
-            android:layout_marginTop="12dp"
-            android:layout_marginBottom="24dp" />
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_card"
+            android:padding="14dp">
+
+            <!-- Tiêu đề -->
+            <TextView
+                android:id="@+id/tvChucNangTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:text="CHỨC NĂNG"
+                android:textColor="@color/library_text_primary"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+        </RelativeLayout>
 
         <!-- Grid chức năng -->
         <androidx.gridlayout.widget.GridLayout
@@ -39,12 +47,17 @@
                 android:id="@+id/layoutTimSach"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
+                android:minHeight="140dp"
                 app:layout_columnWeight="1"
                 android:layout_margin="8dp"
                 android:orientation="vertical"
                 android:gravity="center"
                 android:padding="16dp"
-                android:background="@drawable/card_background">
+                android:background="@drawable/card_background"
+                android:elevation="2dp"
+                android:foreground="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true">
 
                 <ImageView
                     android:layout_width="48dp"
@@ -59,7 +72,7 @@
                     android:text="Tìm sách"
                     android:textAlignment="center"
                     android:textSize="16sp"
-                    android:textColor="#000000" />
+                    android:textColor="@color/library_text_primary" />
             </LinearLayout>
 
             <!-- Ô 2 -->
@@ -67,12 +80,17 @@
                 android:id="@+id/layoutBaoTapChi"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
+                android:minHeight="140dp"
                 app:layout_columnWeight="1"
                 android:layout_margin="8dp"
                 android:orientation="vertical"
                 android:gravity="center"
                 android:padding="16dp"
-                android:background="@drawable/card_background">
+                android:background="@drawable/card_background"
+                android:elevation="2dp"
+                android:foreground="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true">
 
                 <ImageView
                     android:layout_width="48dp"
@@ -87,7 +105,7 @@
                     android:text="Báo - Tạp chí"
                     android:textAlignment="center"
                     android:textSize="16sp"
-                    android:textColor="#000000" />
+                    android:textColor="@color/library_text_primary" />
             </LinearLayout>
 
 
@@ -108,12 +126,17 @@
                 android:id="@+id/layoutLog"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
+                android:minHeight="140dp"
                 app:layout_columnWeight="1"
                 android:layout_margin="8dp"
                 android:orientation="vertical"
                 android:gravity="center"
                 android:padding="16dp"
-                android:background="@drawable/card_background">
+                android:background="@drawable/card_background"
+                android:elevation="2dp"
+                android:foreground="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true">
 
                 <ImageView
                     android:layout_width="48dp"
@@ -128,7 +151,7 @@
                     android:text="Lịch Sử Thay Đổi"
                     android:textAlignment="center"
                     android:textSize="16sp"
-                    android:textColor="#000000" />
+                    android:textColor="@color/library_text_primary" />
             </LinearLayout>
 
             <!-- Ô 4 -->
@@ -136,12 +159,17 @@
                 android:id="@+id/layoutQLSach"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
+                android:minHeight="140dp"
                 app:layout_columnWeight="1"
                 android:layout_margin="8dp"
                 android:orientation="vertical"
                 android:gravity="center"
                 android:padding="16dp"
-                android:background="@drawable/card_background">
+                android:background="@drawable/card_background"
+                android:elevation="2dp"
+                android:foreground="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true">
 
                 <ImageView
                     android:layout_width="48dp"
@@ -156,7 +184,7 @@
                     android:text="Quản Lý Thông Tin Sách"
                     android:textAlignment="center"
                     android:textSize="16sp"
-                    android:textColor="#000000" />
+                    android:textColor="@color/library_text_primary" />
             </LinearLayout>
 
         </androidx.gridlayout.widget.GridLayout>
@@ -176,12 +204,17 @@
                 android:id="@+id/layoutTheThuVien"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
+                android:minHeight="140dp"
                 app:layout_columnWeight="1"
                 android:layout_margin="8dp"
                 android:orientation="vertical"
                 android:gravity="center"
                 android:padding="16dp"
-                android:background="@drawable/card_background">
+                android:background="@drawable/card_background"
+                android:elevation="2dp"
+                android:foreground="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true">
 
                 <ImageView
                     android:layout_width="48dp"
@@ -196,7 +229,7 @@
                     android:text="Quản lý thẻ thư viện"
                     android:textAlignment="center"
                     android:textSize="16sp"
-                    android:textColor="#000000" />
+                    android:textColor="@color/library_text_primary" />
             </LinearLayout>
 
             <!-- Ô 4 -->
@@ -204,12 +237,17 @@
                 android:id="@+id/layoutQLAdmin"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
+                android:minHeight="140dp"
                 app:layout_columnWeight="1"
                 android:layout_margin="8dp"
                 android:orientation="vertical"
                 android:gravity="center"
                 android:padding="16dp"
-                android:background="@drawable/card_background">
+                android:background="@drawable/card_background"
+                android:elevation="2dp"
+                android:foreground="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true">
 
                 <ImageView
                     android:layout_width="48dp"
@@ -224,7 +262,7 @@
                     android:text="Quản Lý Thông Tin Admin"
                     android:textAlignment="center"
                     android:textSize="16sp"
-                    android:textColor="#000000" />
+                    android:textColor="@color/library_text_primary" />
             </LinearLayout>
 
         </androidx.gridlayout.widget.GridLayout>
@@ -244,12 +282,17 @@
                 android:id="@+id/layoutQLMuonTra"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
+                android:minHeight="140dp"
                 app:layout_columnWeight="1"
                 android:layout_margin="8dp"
                 android:orientation="vertical"
                 android:gravity="center"
                 android:padding="16dp"
-                android:background="@drawable/card_background">
+                android:background="@drawable/card_background"
+                android:elevation="2dp"
+                android:foreground="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true">
 
                 <ImageView
                     android:layout_width="48dp"
@@ -264,7 +307,7 @@
                     android:text="Quản lý Mượn Trả Sách"
                     android:textAlignment="center"
                     android:textSize="16sp"
-                    android:textColor="#000000" />
+                    android:textColor="@color/library_text_primary" />
             </LinearLayout>
 
             <!-- Ô 4 -->
@@ -272,12 +315,17 @@
                 android:id="@+id/layoutQLXuPhat"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
+                android:minHeight="140dp"
                 app:layout_columnWeight="1"
                 android:layout_margin="8dp"
                 android:orientation="vertical"
                 android:gravity="center"
                 android:padding="16dp"
-                android:background="@drawable/card_background">
+                android:background="@drawable/card_background"
+                android:elevation="2dp"
+                android:foreground="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true">
 
                 <ImageView
                     android:layout_width="48dp"
@@ -292,7 +340,7 @@
                     android:text="Quản Lý Xử Phạt"
                     android:textAlignment="center"
                     android:textSize="16sp"
-                    android:textColor="#000000" />
+                    android:textColor="@color/library_text_primary" />
             </LinearLayout>
 
         </androidx.gridlayout.widget.GridLayout>

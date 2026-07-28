@@ -1,59 +1,57 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:orientation="vertical"
-    android:padding="16dp"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F4F4F4">
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/library_bg">
 
-    <!-- Nhập liệu xử phạt -->
     <LinearLayout
-        android:orientation="vertical"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:orientation="vertical"
         android:padding="16dp"
-        android:background="@drawable/bg_card"
-        android:layout_marginBottom="12dp">
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/bg_card">
 
         <EditText
             android:id="@+id/edtMaChiTiet"
-            android:hint="Mã chi tiết mượn trả"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:hint="Ma phieu muon tra"
             android:background="@drawable/bg_edittext"
             android:padding="12dp" />
 
         <EditText
             android:id="@+id/edtLyDo"
-            android:hint="Lý do phạt"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
+            android:hint="Ly do phat"
             android:background="@drawable/bg_edittext"
             android:padding="12dp" />
 
         <EditText
             android:id="@+id/edtSoTienPhat"
-            android:hint="Số tiền phạt"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
-            android:background="@drawable/bg_edittext"
+            android:hint="So tien phat"
             android:inputType="numberDecimal"
+            android:background="@drawable/bg_edittext"
             android:padding="12dp" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnLuuXuPhat"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Lưu"
-            android:textColor="#FFFFFF"
-            android:backgroundTint="#4CAF50"
             android:layout_marginTop="12dp"
-            app:cornerRadius="12dp" />
+            android:text="Luu"
+            android:textColor="@color/library_on_primary"
+            android:backgroundTint="@color/library_success"
+            app:cornerRadius="14dp" />
     </LinearLayout>
 
-    <!-- Danh sách xử phạt -->
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recyclerXuPhat"
         android:layout_width="match_parent"
@@ -62,5 +60,5 @@
         android:background="@drawable/bg_card"
         android:padding="8dp"
         android:clipToPadding="false"
-        android:scrollbars="vertical"/>
+        android:scrollbars="vertical" />
 </LinearLayout>

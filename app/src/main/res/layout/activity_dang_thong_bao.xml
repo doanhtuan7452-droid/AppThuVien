@@ -3,34 +3,34 @@
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
+    android:background="@color/library_bg"
     android:fitsSystemWindows="true"
-    android:background="#FFFFFF">
+    android:orientation="vertical">
 
-    <!-- Toolbar đơn giản chỉ chứa tiêu đề -->
     <RelativeLayout
         android:layout_width="match_parent"
         android:layout_height="56dp"
-        android:background="#0288D1"
-        android:paddingHorizontal="16dp"
-        android:gravity="center_vertical">
+        android:background="@drawable/bg_toolbar_gradient"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="16dp">
 
         <TextView
             android:id="@+id/titleToolbar"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
             android:text="Đăng thông báo"
-            android:textColor="#FFFFFF"
-            android:textStyle="bold"
+            android:textColor="@color/library_on_primary"
             android:textSize="18sp"
-            android:layout_centerInParent="true" />
+            android:textStyle="bold" />
     </RelativeLayout>
 
-    <!-- Nội dung nhập -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
+        android:layout_margin="16dp"
         android:layout_weight="1"
+        android:background="@drawable/bg_card"
         android:orientation="vertical"
         android:padding="16dp">
 
@@ -38,58 +38,58 @@
             android:id="@+id/edtTieuDe"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Nhập tiêu đề thông báo"
-            android:textSize="16sp"
-            android:padding="12dp"
+            android:layout_marginBottom="12dp"
             android:background="@drawable/bg_edittext"
-            android:layout_marginBottom="16dp"
-            android:textColor="#000000"
-            android:textStyle="bold"/>
+            android:hint="Nhập tiêu đề thông báo"
+            android:padding="12dp"
+            android:textColor="@color/library_text_primary"
+            android:textColorHint="@color/library_text_secondary"
+            android:textSize="16sp"
+            android:textStyle="bold" />
 
         <EditText
             android:id="@+id/edtNoiDung"
             android:layout_width="match_parent"
             android:layout_height="0dp"
             android:layout_weight="1"
-            android:hint="Nhập nội dung"
-            android:textSize="16sp"
-            android:gravity="top"
-            android:padding="12dp"
-            android:minLines="6"
             android:background="@drawable/bg_edittext"
-            android:textColor="#000000" />
-    </LinearLayout>
+            android:gravity="top"
+            android:hint="Nhập nội dung"
+            android:minLines="6"
+            android:padding="12dp"
+            android:textColor="@color/library_text_primary"
+            android:textColorHint="@color/library_text_secondary"
+            android:textSize="16sp" />
 
-    <!-- Nút điều khiển -->
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="end"
-        android:padding="16dp">
-
-        <Button
-            android:id="@+id/btnHuy"
-            android:layout_width="wrap_content"
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Hủy"
-            android:textColor="#FFFFFF"
-            android:textStyle="bold"
-            android:paddingHorizontal="20dp"
-            android:paddingVertical="10dp"
-            android:layout_marginEnd="8dp"
-            android:background="@drawable/bg_button_red" />
+            android:layout_marginTop="16dp"
+            android:gravity="end"
+            android:orientation="horizontal">
 
-        <Button
-            android:id="@+id/btnLuu"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Lưu"
-            android:textColor="#FFFFFF"
-            android:textStyle="bold"
-            android:paddingHorizontal="20dp"
-            android:paddingVertical="10dp"
-            android:background="@drawable/bg_button_green" />
+            <Button
+                android:id="@+id/btnHuy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_button_red"
+                android:paddingHorizontal="20dp"
+                android:paddingVertical="10dp"
+                android:text="Hủy"
+                android:textColor="@color/library_on_primary"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnLuu"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_button_green"
+                android:paddingHorizontal="20dp"
+                android:paddingVertical="10dp"
+                android:text="Lưu"
+                android:textColor="@color/library_on_primary"
+                android:textStyle="bold" />
+        </LinearLayout>
     </LinearLayout>
-
 </LinearLayout>

@@ -13,7 +13,7 @@
         android:text="Tựa sách"
         android:textSize="16sp"
         android:textStyle="bold"
-        android:textColor="#212121"
+        android:textColor="@color/library_text_primary"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content" />
 
@@ -21,7 +21,7 @@
         android:id="@+id/tvMaTua"
         android:text="Mã: T01"
         android:textSize="14sp"
-        android:textColor="#555555"
+        android:textColor="@color/library_text_secondary"
         android:layout_marginTop="4dp"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content" />
@@ -30,7 +30,7 @@
         android:id="@+id/tvNXB"
         android:text="NXB: Kim Đồng"
         android:textSize="14sp"
-        android:textColor="#555555"
+        android:textColor="@color/library_text_secondary"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content" />
 
@@ -38,7 +38,7 @@
         android:id="@+id/tvNamXuatBan"
         android:text="Năm: 2020"
         android:textSize="14sp"
-        android:textColor="#555555"
+        android:textColor="@color/library_text_secondary"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content" />
 
@@ -56,7 +56,7 @@
             android:src="@android:drawable/ic_menu_edit"
             android:contentDescription="Sửa"
             android:background="?attr/selectableItemBackgroundBorderless"
-            app:tint="#4CAF50"
+            app:tint="@color/library_success"
             android:layout_marginEnd="8dp" />
 
         <ImageButton
@@ -66,6 +66,6 @@
             android:src="@android:drawable/ic_menu_delete"
             android:contentDescription="Xóa"
             android:background="?attr/selectableItemBackgroundBorderless"
-            app:tint="#F44336" />
+            app:tint="@color/library_danger" />
     </LinearLayout>
 </LinearLayout>

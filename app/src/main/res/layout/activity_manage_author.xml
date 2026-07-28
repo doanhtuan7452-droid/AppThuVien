@@ -5,7 +5,7 @@
     android:padding="16dp"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F4F4F4">
+    android:background="@color/library_bg">
 
     <!-- Nhập liệu tác giả -->
     <LinearLayout
@@ -23,8 +23,8 @@
             android:layout_height="wrap_content"
             android:background="@drawable/bg_edittext"
             android:padding="12dp"
-            android:textColor="#000"
-            android:textColorHint="#888"/>
+            android:textColor="@color/library_text_primary"
+            android:textColorHint="@color/library_text_secondary"/>
 
         <EditText
             android:id="@+id/edtTenTacGia"
@@ -58,9 +58,9 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Lưu"
-            android:textColor="#FFFFFF"
-            android:backgroundTint="#4CAF50"
-            app:cornerRadius="12dp" />
+            android:textColor="@color/library_on_primary"
+            android:backgroundTint="@color/library_success"
+            app:cornerRadius="14dp" />
     </LinearLayout>
 
     <!-- Danh sách tác giả -->

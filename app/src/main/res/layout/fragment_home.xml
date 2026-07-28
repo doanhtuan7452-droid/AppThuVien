@@ -1,49 +1,64 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/library_bg"
     android:padding="16dp">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:gravity="center_horizontal">
+        android:orientation="vertical">
 
-        <!-- Logo HUFLIT -->
-        <ImageView
-            android:layout_width="150dp"
-            android:layout_height="150dp"
-            android:src="@drawable/huflit_logo"
-            android:contentDescription="Logo HUFLIT"
-            android:layout_marginBottom="16dp" />
-
-        <!-- Nút Đăng nhập -->
-        <Button
-            android:id="@+id/btnDangNhap"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="ĐĂNG NHẬP"
-            android:backgroundTint="@color/blue"
-            android:textColor="@android:color/white"
-            android:layout_marginBottom="24dp" />
-
-        <!-- Thông tin thư viện -->
-        <TextView
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="THƯ VIỆN TRƯỜNG ĐẠI HỌC NGOẠI NGỮ - TIN HỌC TPHCM\n\nCơ sở 1: 828 Sư Vạn Hạnh, Phường 13, Quận 10 TPHCM\nCơ sở 2: Quốc lộ 22, Xã Tân Xuân, Hóc Môn TPHCM\n\n--------------------\n§ Tổng số tài liệu hiện có: 15.873 nhan đề, ứng với 40.000 bản sách\n§ Tổng số nhan đề tài liệu điện tử: 17.000 nhan đề.\n§ Luận văn, luận án: 1500 nhan đề\n§ Tài liệu nhóm 3: 7000 nhan đề\n§ Tài liệu nhóm 5: 2000 nhan đề\n§ Tài liệu nhóm 7: 8000 nhan đề"
-            android:textSize="16sp"
-            android:lineSpacingExtra="4dp"
-            android:textColor="#000000"
-            android:layout_marginBottom="24dp" />
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_card"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="16dp">
 
-        <!-- Liên kết -->
-        <TextView
+            <ImageView
+                android:layout_width="140dp"
+                android:layout_height="140dp"
+                android:layout_marginBottom="12dp"
+                android:contentDescription="Logo HUFLIT"
+                android:src="@drawable/huflit_logo" />
+
+            <Button
+                android:id="@+id/btnDangNhap"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_button_primary"
+                android:text="ĐĂNG NHẬP"
+                android:textColor="@color/library_on_primary"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="• Cơ sở\n• Lịch làm việc\n• Liên hệ"
-            android:textColor="#0057B8"
-            android:textSize="16sp"
-            android:lineSpacingExtra="6dp" />
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:lineSpacingExtra="4dp"
+                android:text="THƯ VIỆN TRƯỜNG ĐẠI HỌC NGOẠI NGỮ - TIN HỌC TPHCM\n\nCơ sở 1: 828 Sư Vạn Hạnh, Phường 13, Quận 10 TPHCM\nCơ sở 2: Quốc lộ 22, Xã Tân Xuân, Hóc Môn TPHCM\n\n--------------------\n§ Tổng số tài liệu hiện có: 15.873 nhan đề, ứng với 40.000 bản sách\n§ Tổng số nhan đề tài liệu điện tử: 17.000 nhan đề.\n§ Luận văn, luận án: 1500 nhan đề\n§ Tài liệu nhóm 3: 7000 nhan đề\n§ Tài liệu nhóm 5: 2000 nhan đề\n§ Tài liệu nhóm 7: 8000 nhan đề"
+                android:textColor="@color/library_text_primary"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="6dp"
+                android:text="• Cơ sở\n• Lịch làm việc\n• Liên hệ"
+                android:textColor="@color/library_primary"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+        </LinearLayout>
     </LinearLayout>
 </ScrollView>

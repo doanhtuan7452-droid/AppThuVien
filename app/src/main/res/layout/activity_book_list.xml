@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:orientation="vertical"
-    android:padding="16dp"
+    android:padding="10dp"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F4F4F4">
+    android:background="@color/library_bg">
 
     <!-- Thanh menu quản lý -->
     <LinearLayout
@@ -12,13 +12,14 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:weightSum="3"
+        android:layout_marginTop="30dp"
         android:layout_marginBottom="12dp"
         android:gravity="center">
 
         <Button
             android:id="@+id/btnToManageBooks"
             android:text="QL Sách"
-            android:textColor="#FFFFFF"
+            android:textColor="@color/library_on_primary"
             android:background="@drawable/bg_button_primary"
             android:layout_weight="1"
             android:layout_width="0dp"
@@ -28,7 +29,7 @@
         <Button
             android:id="@+id/btnToManageTitles"
             android:text="QL Tựa"
-            android:textColor="#FFFFFF"
+            android:textColor="@color/library_on_primary"
             android:background="@drawable/bg_button_secondary"
             android:layout_weight="1"
             android:layout_width="0dp"
@@ -38,7 +39,7 @@
         <Button
             android:id="@+id/btnToManageAuthors"
             android:text="QL Tác giả"
-            android:textColor="#FFFFFF"
+            android:textColor="@color/library_on_primary"
             android:background="@drawable/bg_button_tertiary"
             android:layout_weight="1"
             android:layout_width="0dp"
