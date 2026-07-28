@@ -1,4 +1,4 @@
-package com.example.thuvien;
+package com.example.thuvien.fragments;
 
 import android.app.Activity;
 import android.content.Intent;
@@ -15,6 +15,9 @@ import androidx.fragment.app.Fragment;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.example.thuvien.R;
+import com.example.thuvien.session.SessionManager;
+import com.example.thuvien.adapters.ThongBaoAdapter;
 import com.example.thuvien.activities.DangThongBaoActivity;
 import com.example.thuvien.activities.ThongBaoChiTietActivity;
 import com.example.thuvien.models.ThongBao;

@@ -1,4 +1,4 @@
-package com.example.thuvien;
+package com.example.thuvien.adapters;
 
 import android.content.Context;
 import android.view.*;
@@ -6,6 +6,7 @@ import android.widget.*;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.example.thuvien.R;
 import com.example.thuvien.models.Book;
 
 import java.util.List;

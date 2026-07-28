@@ -1,4 +1,4 @@
-package com.example.thuvien;
+package com.example.thuvien.activities;
 
 import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
@@ -8,6 +8,10 @@ import android.widget.EditText;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
+
+import com.example.thuvien.database.LibraryDatabase;
+import com.example.thuvien.R;
+import com.example.thuvien.session.SessionManager;
 
 public class LoginActivity extends AppCompatActivity {
 

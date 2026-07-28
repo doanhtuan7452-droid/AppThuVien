@@ -1,4 +1,4 @@
-package com.example.thuvien.activities;
+package com.example.thuvien.services;
 
 import android.content.Intent;
 import android.os.Bundle;
@@ -9,8 +9,8 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.example.thuvien.activities.AddEditBookActivity;
 import com.example.thuvien.adapters.BookAdapter;
-import com.example.thuvien.session.LibraryServiceFacade;
 import com.example.thuvien.R;
 import com.example.thuvien.session.SessionManager;
 import com.example.thuvien.models.Book;

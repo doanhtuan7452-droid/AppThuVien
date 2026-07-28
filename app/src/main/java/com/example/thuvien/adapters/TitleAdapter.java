@@ -1,9 +1,10 @@
-package com.example.thuvien;
+package com.example.thuvien.adapters;
 
 import android.view.*;
 import android.widget.*;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.example.thuvien.R;
 import com.example.thuvien.models.Title;
 
 import java.util.List;

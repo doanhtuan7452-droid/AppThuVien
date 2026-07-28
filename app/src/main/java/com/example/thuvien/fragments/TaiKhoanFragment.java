@@ -1,4 +1,4 @@
-package com.example.thuvien;
+package com.example.thuvien.fragments;
 
 import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
@@ -13,8 +13,12 @@ import android.widget.Toast;
 
 import androidx.fragment.app.Fragment;
 
-import com.example.thuvien.interfaces.SessionObserver;
-import com.example.thuvien.interfaces.SessionUser;
+import com.example.thuvien.database.LibraryDatabase;
+import com.example.thuvien.database.LibraryDatabaseProvider;
+import com.example.thuvien.R;
+import com.example.thuvien.session.SessionManager;
+import com.example.thuvien.session.SessionObserver;
+import com.example.thuvien.session.SessionUser;
 
 public class TaiKhoanFragment extends Fragment {
 

@@ -1,4 +1,4 @@
-package com.example.thuvien;
+package com.example.thuvien.activities;
 
 import android.os.Bundle;
 import android.view.MenuItem;
@@ -9,6 +9,8 @@ import androidx.appcompat.widget.Toolbar;
 import androidx.recyclerview.widget.GridLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.example.thuvien.adapters.BaoTapChiAdapter;
+import com.example.thuvien.R;
 import com.example.thuvien.models.BaoTapChi;
 
 import java.util.ArrayList;

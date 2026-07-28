@@ -1,4 +1,4 @@
-package com.example.thuvien;
+package com.example.thuvien.fragments;
 
 import android.content.Intent;
 import android.os.Bundle;
@@ -13,8 +13,12 @@ import androidx.fragment.app.Fragment;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.example.thuvien.adapters.BookDisplayAdapter;
+import com.example.thuvien.strategies.ContainsBookSearchStrategy;
+import com.example.thuvien.services.LibraryServiceFacade;
+import com.example.thuvien.R;
 import com.example.thuvien.activities.BookDetailActivity;
-import com.example.thuvien.interfaces.BookSearchStrategy;
+import com.example.thuvien.strategies.BookSearchStrategy;
 import com.example.thuvien.models.BookDisplay;
 
 import java.util.ArrayList;

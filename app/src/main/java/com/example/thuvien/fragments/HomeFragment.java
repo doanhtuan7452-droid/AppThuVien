@@ -1,4 +1,4 @@
-package com.example.thuvien;
+package com.example.thuvien.fragments;
 
 import android.content.Intent;
 import android.os.Bundle;
@@ -9,6 +9,7 @@ import android.widget.Button;
 
 import androidx.fragment.app.Fragment;
 
+import com.example.thuvien.R;
 import com.example.thuvien.activities.LoginActivity;
 
 public class HomeFragment extends Fragment {

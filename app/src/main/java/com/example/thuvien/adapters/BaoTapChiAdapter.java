@@ -1,4 +1,4 @@
-package com.example.thuvien;
+package com.example.thuvien.adapters;
 
 import android.view.LayoutInflater;
 import android.view.View;
@@ -8,6 +8,7 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.example.thuvien.R;
 import com.example.thuvien.models.BaoTapChi;
 
 import java.util.List;

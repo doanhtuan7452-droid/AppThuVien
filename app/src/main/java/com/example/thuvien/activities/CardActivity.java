@@ -1,4 +1,4 @@
-package com.example.thuvien;
+package com.example.thuvien.activities;
 
 import android.os.Bundle;
 import android.util.Patterns;
@@ -10,6 +10,10 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.example.thuvien.adapters.CardAdapter;
+import com.example.thuvien.services.LibraryServiceFacade;
+import com.example.thuvien.R;
+import com.example.thuvien.session.SessionManager;
 import com.example.thuvien.models.TheThuVien;
 
 import java.util.ArrayList;

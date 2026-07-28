@@ -1,4 +1,4 @@
-package com.example.thuvien;
+package com.example.thuvien.activities;
 
 import android.os.Bundle;
 import android.widget.ImageView;
@@ -7,6 +7,8 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
+import com.example.thuvien.services.LibraryServiceFacade;
+import com.example.thuvien.R;
 import com.example.thuvien.models.BookDetail;
 
 public class BookDetailActivity extends AppCompatActivity {

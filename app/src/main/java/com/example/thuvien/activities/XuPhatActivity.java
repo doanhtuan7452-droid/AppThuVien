@@ -1,4 +1,4 @@
-package com.example.thuvien;
+package com.example.thuvien.activities;
 
 import android.os.Bundle;
 import android.widget.EditText;
@@ -9,7 +9,13 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.example.thuvien.interfaces.LibraryCommand;
+import com.example.thuvien.services.LibraryServiceFacade;
+import com.example.thuvien.R;
+import com.example.thuvien.session.SessionManager;
+import com.example.thuvien.adapters.XuPhatAdapter;
+import com.example.thuvien.commands.XuPhatDeleteCommand;
+import com.example.thuvien.commands.XuPhatSaveCommand;
+import com.example.thuvien.commands.LibraryCommand;
 import com.example.thuvien.models.XuPhat;
 import com.google.android.material.button.MaterialButton;
 

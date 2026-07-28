@@ -1,4 +1,4 @@
-package com.example.thuvien;
+package com.example.thuvien.fragments;
 
 import android.content.Intent;
 import android.os.Bundle;
@@ -9,6 +9,9 @@ import android.widget.LinearLayout;
 
 import androidx.fragment.app.Fragment;
 
+import com.example.thuvien.services.AdminActionProxy;
+import com.example.thuvien.R;
+import com.example.thuvien.session.SessionManager;
 import com.example.thuvien.activities.ActivityLogActivity;
 import com.example.thuvien.activities.AdminActivity;
 import com.example.thuvien.activities.BaoTapChiActivity;
@@ -16,7 +19,7 @@ import com.example.thuvien.activities.BookListActivity;
 import com.example.thuvien.activities.CardActivity;
 import com.example.thuvien.activities.MuonTraActivity;
 import com.example.thuvien.activities.XuPhatActivity;
-import com.example.thuvien.interfaces.SessionUser;
+import com.example.thuvien.session.SessionUser;
 
 public class ChucNangFragment extends Fragment {
 

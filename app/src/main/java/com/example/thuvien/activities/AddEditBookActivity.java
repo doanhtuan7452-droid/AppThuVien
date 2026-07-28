@@ -1,4 +1,4 @@
-package com.example.thuvien;
+package com.example.thuvien.activities;
 
 import android.app.AlertDialog;
 import android.content.Intent;
@@ -18,6 +18,11 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
+import com.example.thuvien.database.LibraryDatabase;
+import com.example.thuvien.database.LibraryDatabaseProvider;
+import com.example.thuvien.services.LibraryServiceFacade;
+import com.example.thuvien.R;
+import com.example.thuvien.session.SessionManager;
 import com.example.thuvien.models.Book;
 
 import java.util.ArrayList;
